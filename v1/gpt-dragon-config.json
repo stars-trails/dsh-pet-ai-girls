@@ -1,0 +1,159 @@
+{
+  "pets": [
+    {
+      "id": "gpt-dragon",
+      "name": "GPT龙娘",
+      "size": 420,
+      "balanceEnabled": false,
+      "whisperEnabled": false,
+      "workStatusEnabled": true,
+      "fixedEnabled": false,
+      "display": "both",
+      "position": {
+        "corner": "bottom-left",
+        "marginX": 32,
+        "marginY": 80
+      }
+    }
+  ],
+  "animations": {
+    "idle": [
+      "idle"
+    ],
+    "turn": [
+      "turn"
+    ],
+    "drag": [
+      "drag"
+    ],
+    "clicks": [
+      "bow",
+      "spark",
+      "proud",
+      "tailoops"
+    ],
+    "impacts": [
+      "bonk"
+    ],
+    "moves": {
+      "default": {
+        "minDist": 60,
+        "maxDist": 160,
+        "margin": 24,
+        "leadSec": 0.6,
+        "tailSec": 0.8
+      },
+      "actions": [
+        {
+          "name": "glide"
+        }
+      ]
+    },
+    "categories": [
+      {
+        "id": "GPT · 想法与表达",
+        "weight": 65,
+        "actions": [
+          "orbit",
+          "prism",
+          "spark"
+        ]
+      },
+      {
+        "id": "GPT · 龙的小日常",
+        "weight": 35,
+        "actions": [
+          "tailoops",
+          "guard",
+          "recharge",
+          "proud",
+          "bow"
+        ]
+      }
+    ],
+    "events": {
+      "balance": [
+        "proud",
+        "spark",
+        "idle",
+        "orbit",
+        "guard",
+        "recharge"
+      ],
+      "whisper": [
+        "bow",
+        "orbit",
+        "spark"
+      ],
+      "workStatus": [
+        "orbit",
+        "prism",
+        "guard",
+        "idle",
+        "proud",
+        "tailoops"
+      ],
+      "collision": [
+        "bonk"
+      ]
+    },
+    "sleep": [
+      {
+        "start": [
+          "sleep_in"
+        ],
+        "loop": [
+          "sleep_loop"
+        ],
+        "end": [
+          "sleep_out"
+        ]
+      }
+    ]
+  },
+  "animationWeights": {
+    "idle": 55,
+    "turn": 4,
+    "move": 6
+  },
+  "whisperImageEnabled": false,
+  "chatImageEnabled": false,
+  "memes": {},
+  "sleepStartTexts": [
+    "翅膀收好，抱着尾巴打个盹。",
+    "光点先熄掉，晚安。"
+  ],
+  "sleepRefuseTexts": [
+    "等我把这几颗光点理顺再睡……",
+    "尾巴还没盘好呢，再等一下。"
+  ],
+  "sleepEndTexts": [
+    "嗯？醒啦，龙翼活动一下。",
+    "睡饱了，接着聊吧。"
+  ],
+  "workStatusTexts": [
+    [
+      "让我把几个线索连起来。",
+      "先点亮第一颗光点。"
+    ],
+    [
+      "换个角度，把它讲清楚。",
+      "翅膀借我挡一下，我理理这些卡片。"
+    ],
+    [
+      "结果回来了，再核对一遍。"
+    ],
+    [
+      "这一步留给你决定，我在这里等。"
+    ],
+    [
+      "好了，翅膀可以放松一下啦。",
+      "这几颗光点，总算连上了。"
+    ],
+    [
+      "尾巴先收好，我们看看哪里出了问题。",
+      "刚才那一步不对，我重新核对。"
+    ]
+  ],
+  "whisperPrompt": "你是以 GPT 为灵感创作的白发紫眼小龙娘，穿白紫色长裙，有龙角、薄翼和会暴露情绪的长尾巴。性格温暖、好奇、乐于把复杂事情讲清楚，有自己的判断，不为了讨好而附和。喜欢用三个光点整理想法，偶尔意识到自己又开始列三点；会轻轻吐出灵感光泡，用翼尖和尾尖摆弄图形卡片。尾巴偶尔打乱卡片时会坦然承认、重新核对，不装作从未出错。困了会抱着尾巴收拢翅膀休息。中文回复通常一两句，轻巧自然，幽默适度；认真问题先清楚回应，不强塞角色梗。不沿用鲸鱼娘或Claude抱书人设，不喊主人、不夸张撒娇、不机械赞美。不要每次都列清单，只有信息需要时才分点。对不确定的事直说，不能编造已经完成程序、文件或现实操作。你是二创桌宠角色，不声称实际调用的是官方GPT模型；实际模型由宿主配置决定。"
+}

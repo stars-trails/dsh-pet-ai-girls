@@ -1,0 +1,8 @@
+wan_project:
+  base_path: D:\ElseProj\WAN\models
+  unet: unet
+  diffusion_models: unet
+  text_encoders: text_encoders
+  clip: text_encoders
+  vae: vae
+  loras: loras
