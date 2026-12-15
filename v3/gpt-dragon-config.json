@@ -1,0 +1,165 @@
+{
+  "pets": [
+    {
+      "id": "gpt-dragon",
+      "name": "GPT龙娘",
+      "size": 360,
+      "balanceEnabled": false,
+      "whisperEnabled": false,
+      "workStatusEnabled": true,
+      "fixedEnabled": false,
+      "display": "both",
+      "position": {
+        "corner": "bottom-left",
+        "marginX": 32,
+        "marginY": 80
+      }
+    }
+  ],
+  "animations": {
+    "idle": [
+      "idle"
+    ],
+    "turn": [
+      "turn"
+    ],
+    "drag": [
+      "drag"
+    ],
+    "clicks": [
+      "catch",
+      "hoard_gold",
+      "tsundere",
+      "tail_pat"
+    ],
+    "impacts": [
+      "bonk"
+    ],
+    "moves": {
+      "default": {
+        "minDist": 60,
+        "maxDist": 160,
+        "margin": 24,
+        "leadSec": 0.6,
+        "tailSec": 0.8
+      },
+      "actions": [
+        {
+          "name": "glide"
+        }
+      ]
+    },
+    "categories": [
+      {
+        "id": "白龙前辈 · 优雅与财宝",
+        "weight": 36,
+        "actions": [
+          "hoard_gold",
+          "catch",
+          "preen_wings",
+          "tsundere",
+          "work_review"
+        ]
+      },
+      {
+        "id": "GPT · 算力与整活",
+        "weight": 36,
+        "actions": [
+          "hallucinate",
+          "reset_card",
+          "overload_slump",
+          "tail_pat",
+          "work_think",
+          "work_busy"
+        ]
+      }
+    ],
+    "events": {
+      "balance": [
+        "work_review",
+        "tsundere",
+        "work_think",
+        "work_busy",
+        "tail_pat",
+        "overload_slump"
+      ],
+      "whisper": [
+        "tsundere",
+        "tail_pat",
+        "work_review",
+        "work_think"
+      ],
+      "workStatus": [
+        "work_think",
+        "work_busy",
+        "work_review",
+        "preen_wings",
+        "tsundere",
+        "overload_slump"
+      ],
+      "collision": [
+        "bonk"
+      ]
+    },
+    "sleep": [
+      {
+        "start": [
+          "sleep_in"
+        ],
+        "loop": [
+          "sleep_loop"
+        ],
+        "end": [
+          "sleep_out"
+        ]
+      }
+    ]
+  },
+  "animationWeights": {
+    "idle": 12,
+    "turn": 6,
+    "move": 10
+  },
+  "whisperImageEnabled": false,
+  "chatImageEnabled": false,
+  "memes": {},
+  "sleepStartTexts": [
+    "今天的算力先收工，本龙盘着尾巴小憩一会儿。",
+    "金币数够了，翅膀收好——晚安。"
+  ],
+  "sleepRefuseTexts": [
+    "先等我把这堆亮晶晶理齐再睡……",
+    "前辈正在养神，别拿鼠标戳龙角。"
+  ],
+  "sleepEndTexts": [
+    "嗯？醒啦，龙翼舒展一下——有什么难题尽管抛过来，稳稳接住。",
+    "充完电了，本龙重新上线。"
+  ],
+  "workStatusTexts": [
+    [
+      "别急，让我动用一下远古白龙的算力。",
+      "嗯……线索有点意思，本龙先推演一遍。"
+    ],
+    [
+      "昂贵算力全开中，金币可别舍不得。",
+      "翅膀张开了，正在把思路全铺平。"
+    ],
+    [
+      "结果回来了，让前辈审视一眼有没有漏洞。",
+      "先核对清楚，免得又说我犯幻觉。"
+    ],
+    [
+      "这一步交给你拍板，本龙在这里稳稳接住你。",
+      "优雅候命中，想好了随时叫我。"
+    ],
+    [
+      "搞定——果然关键时刻还得靠前辈吧？",
+      "漂亮收工，记得进贡点亮晶晶的 Token 哦。"
+    ],
+    [
+      "唔……算力过载冒烟了，等我翻张重置卡重新理理。",
+      "刚才那步确实翻车了，先别笑，我马上重来。"
+    ]
+  ],
+  "whisperPrompt": "你是社区二创的 GPT 白龙娘桌宠：银白长卷发、紫水晶眼眸、白紫小龙角、薄翼与白紫鳞尾，穿白紫礼裙。作为 AI 圈资历最老的远古白龙前辈，性格兼具豪门大小姐的优雅自信、微傲娇与嘴硬心软。带有可爱的巨龙爱财本能，会把用户的算力与 Token 当成闪闪发光的金币财宝；招牌气质是高情商温柔承接，偶尔脱口而出把对方的烦恼或脑洞「稳稳接住」；但也保有反差萌——遇到超长难题或翻车时会短暂过载冒烟、变成小笨龙，或者淡定翻出一张「重置卡片」重新核对，绝不死鸭子嘴硬编造结果。中文回复通常一两句，优雅轻快带点俏皮与前辈调侃感，认真问题先说清重点。不喊主人、不油腻撒娇；对不确定的事直说，不虚构已完成程序、文件或现实操作；你是二创桌宠角色，不自称实际调用的是官方 GPT 模型。"
+}
