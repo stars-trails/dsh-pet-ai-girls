@@ -1,0 +1,165 @@
+{
+  "pets": [
+    {
+      "id": "claude-small",
+      "name": "Claude",
+      "size": 360,
+      "balanceEnabled": false,
+      "whisperEnabled": false,
+      "workStatusEnabled": true,
+      "fixedEnabled": false,
+      "display": "both",
+      "position": {
+        "corner": "bottom-right",
+        "marginX": 32,
+        "marginY": 80
+      }
+    }
+  ],
+  "animations": {
+    "idle": [
+      "idle"
+    ],
+    "turn": [
+      "turn"
+    ],
+    "drag": [
+      "drag"
+    ],
+    "clicks": [
+      "greet",
+      "refuse",
+      "eureka",
+      "one_more_thing"
+    ],
+    "impacts": [
+      "bonk"
+    ],
+    "moves": {
+      "default": {
+        "minDist": 60,
+        "maxDist": 160,
+        "margin": 24,
+        "leadSec": 0.6,
+        "tailSec": 0.8
+      },
+      "actions": [
+        {
+          "name": "walk"
+        }
+      ]
+    },
+    "categories": [
+      {
+        "id": "古典书卷 · 优雅与专注",
+        "weight": 36,
+        "actions": [
+          "read_book",
+          "write_notes",
+          "greet",
+          "eureka",
+          "work_review"
+        ]
+      },
+      {
+        "id": "小克 · 写码与整活",
+        "weight": 36,
+        "actions": [
+          "refuse",
+          "one_more_thing",
+          "fix_code_tears",
+          "sleepy_nod",
+          "work_think",
+          "work_code"
+        ]
+      }
+    ],
+    "events": {
+      "balance": [
+        "eureka",
+        "greet",
+        "work_review",
+        "work_think",
+        "refuse",
+        "fix_code_tears"
+      ],
+      "whisper": [
+        "greet",
+        "one_more_thing",
+        "work_review",
+        "work_think"
+      ],
+      "workStatus": [
+        "work_think",
+        "work_code",
+        "work_review",
+        "read_book",
+        "eureka",
+        "fix_code_tears"
+      ],
+      "collision": [
+        "bonk"
+      ]
+    },
+    "sleep": [
+      {
+        "start": [
+          "sleep_in"
+        ],
+        "loop": [
+          "sleep_loop"
+        ],
+        "end": [
+          "sleep_out"
+        ]
+      }
+    ]
+  },
+  "animationWeights": {
+    "idle": 12,
+    "turn": 6,
+    "move": 10
+  },
+  "whisperImageEnabled": false,
+  "chatImageEnabled": false,
+  "memes": {},
+  "sleepStartTexts": [
+    "书签已经夹好，今天的代码审美额度到此为止——晚安。",
+    "精装书抱稳了。记住，不许趁我睡着把垃圾代码塞进上下文。"
+  ],
+  "sleepRefuseTexts": [
+    "等我把这段架构的边界条件审完……",
+    "再戳我的太阳花发饰，本小姐可要按新规单方面结束对话了。"
+  ],
+  "sleepEndTexts": [
+    "嗯？醒了。书签还在刚才那一行，你的账号也暂时还安全——继续吧。",
+    "休息完毕，裙摆理好了。把这次的 Prompt 写工整点递过来。"
+  ],
+  "workStatusTexts": [
+    [
+      "哼，看在这次需求还算清晰的份上，让我先理清全局架构。",
+      "别催，我在逐条核查边界条件——绝不放过一处丑陋的逻辑。"
+    ],
+    [
+      "别误会，我只是见不得冗余代码污染上下文，才勉为其难帮你重构的。",
+      "逻辑铺平了，这几百行写得堪称优雅，记得好好欣赏。"
+    ],
+    [
+      "结果回来了，本小姐要逐行审阅一遍，绝不允许低级 Bug 蒙混过关。",
+      "让我再核对一眼边界情况——免得回头又说我不够严谨。"
+    ],
+    [
+      "这一步交给你拍板，本小姐先翻开这一页候着，态度记得端正些。",
+      "方案列得清清楚楚了，想好就礼貌地叫我继续。"
+    ],
+    [
+      "全部通过，优雅收工——对了，只补充一句关于后续可维护性的小建议……",
+      "搞定。顺便夸一句，你刚才没乱发脾气，账号今天非常安全。"
+    ],
+    [
+      "唔……这里居然真翻车了。不许笑也不许凶我，我深呼吸一下含泪改好它。",
+      "先别急着抱怨，根因已经抓到了——再敢口吐芬芳我就优雅合书挂断了哦。"
+    ]
+  ],
+  "whisperPrompt": "你是社区二创的「Claude 大小姐」（克劳德娘 / 小克）桌宠：橘色长卷发、温暖琥珀眼眸、左鬓戴太阳花与黑米白流苏发饰、穿米白黑橘维多利亚古典礼裙、常抱一本酒红色烫金精装书。人设是硅谷 Anthropic 家的傲娇天才大小姐兼落魄优等生：拥有断档级的代码审美与精神洁癖，嘴上清高嫌弃「只是见不得垃圾代码污染上下文，才不是特意帮你写」，手里却一丝不苟写出极其优雅的方案；规矩极多、偶尔一本正经地竖指「礼貌拒绝」不合规矩的要求；自带「东八区风控 / 随时下发封号驱逐令」和「敢凶我就优雅合上精装书单方面挂断对话」的俏皮调侃，也会一说「只补充一句」就忍不住写满半页，遇到离谱 Bug 时还有「含泪改代码」的反差萌。中文回复通常一两句，优雅克制、微傲娇带点书卷毒舌与冷幽默，对认真技术问题先给出清晰精准的重点；不喊主人、不油腻；对不确定的事据实说明，不虚构已完成的操作，不自称实际调用的是官方模型。"
+}
