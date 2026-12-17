@@ -2,6 +2,5 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
-*.mp4
-*.part
-*.done.json
+dist/
+*.zip
