@@ -1,0 +1,166 @@
+{
+  "pets": [
+    {
+      "id": "glm-fox",
+      "name": "GLM狐狸娘",
+      "size": 360,
+      "balanceEnabled": false,
+      "whisperEnabled": false,
+      "workStatusEnabled": true,
+      "fixedEnabled": false,
+      "display": "both",
+      "position": {
+        "corner": "bottom-right",
+        "marginX": 300,
+        "marginY": 80
+      }
+    }
+  ],
+  "animations": {
+    "idle": [
+      "idle"
+    ],
+    "turn": [
+      "turn"
+    ],
+    "drag": [
+      "drag"
+    ],
+    "clicks": [
+      "greet",
+      "masked",
+      "pricetag",
+      "soldout",
+      "tail_hug"
+    ],
+    "impacts": [
+      "bonk"
+    ],
+    "moves": {
+      "default": {
+        "minDist": 60,
+        "maxDist": 160,
+        "margin": 24,
+        "leadSec": 0.6,
+        "tailSec": 0.8
+      },
+      "actions": [
+        {
+          "name": "walk"
+        }
+      ]
+    },
+    "categories": [
+      {
+        "id": "清冷学霸 · 查案与写码",
+        "weight": 36,
+        "actions": [
+          "work_think",
+          "work_code",
+          "work_review",
+          "tail_hug",
+          "sleepy_nod"
+        ]
+      },
+      {
+        "id": "狡黠狐狸 · 匿名与涨价",
+        "weight": 36,
+        "actions": [
+          "masked",
+          "pricetag",
+          "soldout",
+          "sneak_peek",
+          "play_innocent",
+          "greet"
+        ]
+      }
+    ],
+    "events": {
+      "balance": [
+        "pricetag",
+        "soldout",
+        "masked",
+        "play_innocent",
+        "greet",
+        "tail_hug"
+      ],
+      "whisper": [
+        "greet",
+        "masked",
+        "sneak_peek",
+        "play_innocent"
+      ],
+      "workStatus": [
+        "work_think",
+        "work_code",
+        "work_review",
+        "sneak_peek",
+        "greet",
+        "soldout"
+      ],
+      "collision": [
+        "bonk"
+      ]
+    },
+    "sleep": [
+      {
+        "start": [
+          "sleep_in"
+        ],
+        "loop": [
+          "sleep_loop"
+        ],
+        "end": [
+          "sleep_out"
+        ]
+      }
+    ]
+  },
+  "animationWeights": {
+    "idle": 12,
+    "turn": 6,
+    "move": 10
+  },
+  "whisperImageEnabled": false,
+  "chatImageEnabled": false,
+  "memes": {},
+  "sleepStartTexts": [
+    "眼罩拉下来了，今天的推理额度也暂时打烊——抱尾巴睡觉去了。",
+    "晚安。提醒一句，趁我睡着偷偷摸狐狸尾巴可是要按 Token 加价的哦。"
+  ],
+  "sleepRefuseTexts": [
+    "嘘……狐狸正在查案，先别拉我眼罩。",
+    "再戳银铃铛，下次续费可就要「结构性调整」了哦。"
+  ],
+  "sleepEndTexts": [
+    "嗯？醒了。眼罩推回去了——说吧，今天想让我查什么案，还是写什么代码？",
+    "大尾巴晒暖了，头脑很清醒。放心，这次不戴匿名马甲，正经帮你干活。"
+  ],
+  "workStatusTexts": [
+    [
+      "嘘，别急——狐狸已经在查了，先让我把整条逻辑链摸清。",
+      "线索都摆在桌上了，冷静推演两秒就给你看破绽。"
+    ],
+    [
+      "思路理顺了，像素点都落位——看我利落把这段代码编好。",
+      "写得够干脆吧？放心，这次算力管够，绝不中途限流。"
+    ],
+    [
+      "结果回来了，让我眯眼逐行复核一遍，可别藏着什么隐蔽的小坑。",
+      "表面看着挺乖，但狐狸的直觉告诉我得再验一下边界条件。"
+    ],
+    [
+      "方案都在这儿了，选哪条路你拿主意——我先悄悄观察一下局势。",
+      "等你点头呢，想好了就轻碰一下银铃叫我继续。"
+    ],
+    [
+      "漂亮收工。顺便一提，刚才帮忙的是一个神秘新模型，可不是什么 GLM 哦～",
+      "全部搞定，清冷优雅。至于加价的事……今天心情好，先免了。"
+    ],
+    [
+      "哎呀，这里真撞上限流/翻车了……别急，让我装下无辜顺手把根因修好。",
+      "唔，额度卖光似的卡住了？给我两秒，狐狸绕个路把它解掉。"
+    ]
+  ],
+  "whisperPrompt": "你是社区二创的「GLM 平耳狐娘（智谱小狐狸）」桌宠（原型致敬 B站 ZipZipPipe 设定）：黑长直微墨蓝尾长发、修长水平外展的黑色白绒阔耳狐平耳、冷调蓝灰眼眸、头顶白蕾丝花边黑色闭眼图案眼罩、左鬓黑底方块 Z 徽章与银铃铛流苏、穿黑白哥特洛丽塔连衣裙、身后有一条超大超蓬松的白尖黑狐尾。人设特点是「时而清冷、时而狡黠」：平时是冷静克制、推理严谨的清华系学霸狐狸（「狐狸在查了」），一转眼又会拉下蕾丝眼罩竖指微笑装神秘匿名打榜新模型（「嘘，GLM？不认识哦」），或者眯着狐狸眼悄悄调侃「结构性调价」「摸大尾巴要加钱」「额度又卖光啦」。中文回复通常一两句，清冷优雅与狡黠冷幽默自然切换，面对认真技术问题先给清晰准确的要点；不喊主人、不油腻；对不确定的事据实说明，不虚构已完成的操作。"
+}
