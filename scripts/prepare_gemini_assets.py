@@ -80,7 +80,7 @@ def extract_front_clean(ref_path: Path) -> Image.Image:
             continue
         cy_rel = (ys.mean() - top_y) / float(char_h)
         cx_dist = abs(xs.mean() - mid_x) / float(char_w)
-        if cx_dist > 0.24 and 0.25 < cy_rel < 0.50:
+        if cx_dist > 0.24 and 0.35 < cy_rel < 0.50:
             bg |= comp
             print(f"  Removed enclosed outer hair/sleeve white gap: area={area}, cy_rel={cy_rel:.2f}, cx_dist={cx_dist:.2f}", flush=True)
 
@@ -160,14 +160,14 @@ def place_on_greenscreen(char: Image.Image, target_h: int, feet_y: int = 432) ->
 
 def make_avatar(front_rgba: Image.Image, out_path: Path) -> None:
     fw, fh = front_rgba.size
-    crop_h = int(round(fh * 0.50))
+    crop_h = int(round(fh * 0.60))
     upper_alpha = np.array(front_rgba)[:crop_h, :, 3]
     _, uxs = np.where(upper_alpha > 20)
     x0 = max(0, int(uxs.min()) - 8) if len(uxs) else 0
     x1 = min(fw, int(uxs.max()) + 9) if len(uxs) else fw
     sub = front_rgba.crop((x0, 0, x1, crop_h))
     canvas = Image.new("RGBA", (512, 512), (242, 240, 252, 255))
-    pad = 18
+    pad = 16
     s = min((512 - 2 * pad) / sub.width, (512 - 2 * pad) / sub.height)
     nw, nh = int(round(sub.width * s)), int(round(sub.height * s))
     rs = sub.resize((nw, nh), Image.LANCZOS)
@@ -188,7 +188,7 @@ def main() -> int:
     if sleep_raw.exists():
         sleep_char = chroma_key_sleep_raw(sleep_raw)
         sleep_char.save(ASSETS / "gemini-sleep-transparent.png", "PNG")
-        sleep_gs = place_on_greenscreen(sleep_char, target_h=286, feet_y=432)
+        sleep_gs = place_on_greenscreen(sleep_char, target_h=316, feet_y=432)
         sleep_gs.save(ASSETS / "gemini-sleep-832x480.png", "PNG")
         pair = Image.new("RGB", (832 * 2, 480))
         pair.paste(front_gs, (0, 0))
