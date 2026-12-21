@@ -5,11 +5,13 @@
 > **二次创作致谢**：本仓库所有角色包均为基于 [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet) 制作与归档的自定义桌宠，遵循原作者的二次创作署名约定。
 
 <p align="center">
-  <a href="packs/gpt-dragon/"><img src="packs/gpt-dragon/dsh-pet/gpt-dragon-avatar.png" width="160" alt="GPT白龙娘"></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="packs/claude-small/"><img src="packs/claude-small/dsh-pet/claude-small-avatar.png" width="160" alt="Claude大小姐"></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="packs/glm-fox/"><img src="packs/glm-fox/dsh-pet/glm-fox-avatar.png" width="160" alt="GLM平耳狐娘"></a>
+  <a href="packs/gpt-dragon/"><img src="packs/gpt-dragon/dsh-pet/gpt-dragon-avatar.png" width="150" alt="GPT白龙娘"></a>
+  &nbsp;&nbsp;
+  <a href="packs/claude-small/"><img src="packs/claude-small/dsh-pet/claude-small-avatar.png" width="150" alt="Claude大小姐"></a>
+  &nbsp;&nbsp;
+  <a href="packs/glm-fox/"><img src="packs/glm-fox/dsh-pet/glm-fox-avatar.png" width="150" alt="GLM平耳狐娘"></a>
+  &nbsp;&nbsp;
+  <a href="packs/gemini-cat/"><img src="packs/gemini-cat/dsh-pet/gemini-cat-avatar.png" width="150" alt="Gemini哈基米猫娘"></a>
 </p>
 
 ---
@@ -21,15 +23,16 @@
 | **GPT 白龙娘** | `gpt-dragon` | [packs/gpt-dragon](packs/gpt-dragon/README.md) | 19 段稳色透明 WebM · 10s 清冷悬空拖拽 · 含 Codex Pets v2 精灵图 | [dsh-pet-gpt-dragon.zip](https://github.com/stars-trails/dsh-pet-ai-girls/releases/latest) / [codex-pet-gpt-dragon.zip](https://github.com/stars-trails/dsh-pet-ai-girls/releases/latest) |
 | **Claude 大小姐** | `claude-small` | [packs/claude-small](packs/claude-small/README.md) | 19 段 A 档校色稳色透明 WebM · 10s 护书悬空拖拽 · 与龙娘同高齐平 | [dsh-pet-claude-small.zip](https://github.com/stars-trails/dsh-pet-ai-girls/releases/latest) |
 | **GLM 平耳狐娘** | `glm-fox` | [packs/glm-fox](packs/glm-fox/README.md) | 19 段稳色透明 WebM · 真·拉眼罩抱尾睡眠 · 10s 悬空拖拽 · 致敬 ZipZipPipe 原设 | [dsh-pet-glm-fox.zip](https://github.com/stars-trails/dsh-pet-ai-girls/releases/latest) |
+| **Gemini 哈基米猫娘** | `gemini-cat` | [packs/gemini-cat](packs/gemini-cat/README.md) | 19 段稳色透明 WebM · 反重力漂浮/哈气/香蕉画笔 · 10s 悬空拖拽 · 致敬 ZipZipPipe 原设 | [dsh-pet-gemini-cat.zip](https://github.com/stars-trails/dsh-pet-ai-girls/releases/latest) |
 
-*(后续新增 Gemini 猫娘、Qwen、DeepSeek 等角色时，只需在 `packs/<新角色ID>/` 下按统一结构扩展即可。)*
+*(后续新增 Qwen 千问大小姐、Grok 小恶魔、Kimi 等角色时，只需在 `packs/<新角色ID>/` 下按统一结构扩展即可。)*
 
 ---
 
 ## 快速导入到 `dsh-pet`
 
 ### 方式一：直接下载单个角色 `.zip`（最省心）
-1. 前往 [Releases](https://github.com/stars-trails/dsh-pet-ai-girls/releases/latest) 下载你想养的角色压缩包（如 `dsh-pet-gpt-dragon.zip`、`dsh-pet-claude-small.zip` 或 `dsh-pet-glm-fox.zip`）；
+1. 前往 [Releases](https://github.com/stars-trails/dsh-pet-ai-girls/releases/latest) 下载你想养的角色压缩包（如 `dsh-pet-gpt-dragon.zip`、`dsh-pet-claude-small.zip`、`dsh-pet-glm-fox.zip` 或 `dsh-pet-gemini-cat.zip`）；
 2. 直接解压到 `$DSH_HOME/dsh-pet/pet/`（Windows 默认为 `C:\Users\<用户名>\.dsh\dsh-pet\pet\`）；
 3. 重启 DSH，或在已有桌宠右键菜单点击 **「重载配置」** 即可生效。
 
@@ -39,6 +42,7 @@
 .\scripts\install.ps1 gpt-dragon
 .\scripts\install.ps1 claude-small
 .\scripts\install.ps1 glm-fox
+.\scripts\install.ps1 gemini-cat
 
 # 一次安装全部角色包（加 -IncludeCodexPet 可同步安装 Codex 桌面端精灵图）
 .\scripts\install.ps1 all -IncludeCodexPet
@@ -65,7 +69,12 @@
 │   │   ├── dsh-pet/
 │   │   ├── keyframes/
 │   │   └── previews/
-│   └── glm-fox/                     # GLM 平耳狐娘独立包（同构）
+│   ├── glm-fox/                     # GLM 平耳狐娘独立包（同构）
+│   │   ├── README.md
+│   │   ├── dsh-pet/
+│   │   ├── keyframes/
+│   │   └── previews/
+│   └── gemini-cat/                  # Gemini 哈基米猫娘独立包（同构）
 │       ├── README.md
 │       ├── dsh-pet/
 │       ├── keyframes/
