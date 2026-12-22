@@ -23,7 +23,7 @@
 | **GPT 白龙娘** | `gpt-dragon` | [packs/gpt-dragon](packs/gpt-dragon/README.md) | 19 段稳色透明 WebM · 10s 清冷悬空拖拽 · 含 Codex Pets v2 精灵图 | [dsh-pet-gpt-dragon.zip](https://github.com/stars-trails/dsh-pet-ai-girls/releases/latest) / [codex-pet-gpt-dragon.zip](https://github.com/stars-trails/dsh-pet-ai-girls/releases/latest) |
 | **Claude 大小姐** | `claude-small` | [packs/claude-small](packs/claude-small/README.md) | 19 段 A 档校色稳色透明 WebM · 10s 护书悬空拖拽 · 与龙娘同高齐平 | [dsh-pet-claude-small.zip](https://github.com/stars-trails/dsh-pet-ai-girls/releases/latest) |
 | **GLM 平耳狐娘** | `glm-fox` | [packs/glm-fox](packs/glm-fox/README.md) | 19 段稳色透明 WebM · 真·拉眼罩抱尾睡眠 · 10s 悬空拖拽 · 致敬 ZipZipPipe 原设 | [dsh-pet-glm-fox.zip](https://github.com/stars-trails/dsh-pet-ai-girls/releases/latest) |
-| **Gemini 哈基米猫娘** | `gemini-cat` | [packs/gemini-cat](packs/gemini-cat/README.md) | 19 段稳色透明 WebM · 反重力漂浮/哈气/香蕉画笔 · 10s 悬空拖拽 · 致敬 ZipZipPipe 原设 | [dsh-pet-gemini-cat.zip](https://github.com/stars-trails/dsh-pet-ai-girls/releases/latest) |
+| **Gemini 哈基米猫娘** | `gemini-cat` | [packs/gemini-cat](packs/gemini-cat/README.md) | 20 段稳色透明 WebM · 含棘背龙形态觉醒/反重力/香蕉画笔 · 10s 悬空拖拽 · 致敬 ZipZipPipe 原设 | [dsh-pet-gemini-cat.zip](https://github.com/stars-trails/dsh-pet-ai-girls/releases/latest) |
 
 *(后续新增 Qwen 千问大小姐、Grok 小恶魔、Kimi 等角色时，只需在 `packs/<新角色ID>/` 下按统一结构扩展即可。)*
 

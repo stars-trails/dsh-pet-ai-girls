@@ -1,7 +1,7 @@
-"""Batch generate all 19 persona-driven ZipZipPipe Gemini Cat Girl (Hakimi) animations on HP Workstation.
+"""Batch generate all 20 persona-driven ZipZipPipe Gemini Cat Girl (Hakimi) animations on HP Workstation.
 
 Pipeline matches GPT-Dragon v3 / Claude-small / GLM-fox:
-- 18 seamless WanFirstLastFrameToVideo clips (832x480, 81f @ 16fps, 4-step LightX2V)
+- 19 seamless WanFirstLastFrameToVideo clips (832x480, 81f @ 16fps, 4-step LightX2V), including bonus `spinosaurus` mode
 - 1 dedicated WanImageToVideo (97f @ 16fps) refined collar-pendulum drag clip (10.0s @ 24fps)
 - Canonical standing transform locked from idle (2160x1215, TARGET_HEIGHT=900, FEET_Y=1115) — 1:1 parity with GPT/Claude/GLM!
 - Exact monotonic quantile temporal tone-lock (delta ~0 RGB, zero transition flash)
@@ -68,11 +68,12 @@ DRAG_NEG = (
 PREFIX = (
     "固定机位，纯粹均匀的纯绿色绿幕背景（#00FF00），无阴影无渐变无地面线。"
     "画面正中央的Q版星辰蓝紫渐变长卷发猫娘少女（蓝紫渐变粉紫超长卷发、头顶俏皮呆毛、双侧小丸子头、蓝紫粉内耳毛绒猫耳、"
-    "左侧大号幻彩金边四芒星发饰、左粉右金异色瞳、古灵精怪猫猫嘴、深靛蓝金边星辰露脐短上衣与白袖口宽大外披袖、"
-    "深蓝金链星辰短裙配白蕾丝衬裙与双星辰飘带、右腿深蓝星辰腿环、白色泡泡堆堆袜与虹彩厚底鞋、身后蓬松蓝紫渐变粉毛绒猫尾）"
+    "左侧大号幻彩金边四芒星发饰、左粉右金异色瞳、古灵精怪猫猫嘴、深靛蓝金边星辰露脐短上衣与胸口白底幻彩四芒星、"
+    "轻盈飘逸的深蓝紫金边长款星辰广袖、深蓝金链星辰百褶短裙配白蕾丝衬裙与双星辰飘带、右腿深蓝星辰腿环、"
+    "白色堆堆袜与虹彩厚底玛丽珍鞋、身后蓬松蓝紫渐变粉毛绒猫尾）"
     "保持清晰稳定的精致二次元赛璐璐线稿画风，头身比、异色瞳、猫耳猫尾、服装与大小全程固定，"
     "所有动作与幻彩星辰微光全程保持在绿幕中央安全区内，绝不触碰或超出画面边缘，无镜头推拉晃动。"
-    "任何星芒光效与小道具都从无到有自然凝聚出现，并在动作结束前彻底消散，末帧画面干净无残留。"
+    "任何星芒光效、背帆虚影与小道具都从无到有自然凝聚出现，并在动作结束前彻底消散，末帧画面干净无残留。"
 )
 
 FLF2V_CLIPS = [
@@ -245,6 +246,19 @@ FLF2V_CLIPS = [
         ),
     },
     {
+        "name": "spinosaurus",
+        "start": FRONT_IMG,
+        "end": FRONT_IMG,
+        "seed": 7220,
+        "prompt": (
+            PREFIX + "星辰猫娘仿佛突然被惊吓或触到逆鳞，瞬间激活爆笑又威风的「猫猫开启棘背龙形态」！她猛地微微伏低身子、"
+            "灵巧地弓起背部并略微侧身进入炸毛戒备姿态，毛绒猫耳瞬间向两侧压平变成威风可爱的飞机耳，头顶呆毛、超长蓝紫粉卷发与身后大猫尾全部蓬松竖起炸毛！"
+            "紧接着她背后沿着弓起的脊背猛然破空展开一道醒目夺目、半透明发光的深蓝紫与幻彩青紫星河棘背龙背帆虚影（清晰高耸的棘背龙鳍刺轮廓与星尘金芒，"
+            "全程完整保持在绿幕中央安全区内绝不切边），双手抬起在胸前摆出威慑小猫爪，左粉右金异色瞳锐利微眯、脸颊微红露出可爱小虎牙霸气「哈——」了一声示威（保持精致可爱绝不狰狞崩坏）！"
+            "展示片刻后，身后的星河棘背龙背帆化作璀璨细碎星尘彻底消散，她微微一怔随即略带不好意思地抚平耳朵与炸毛大猫尾，轻盈站直无缝回到标准正面站立。"
+        ),
+    },
+    {
         "name": "sleep_in",
         "start": FRONT_IMG,
         "end": SLEEP_IMG,
@@ -282,7 +296,7 @@ FLF2V_CLIPS = [
 DRAG_PROMPT = (
     "纯正#00FF00绿幕背景，精致二次元日系Q版星辰蓝紫卷发猫娘动画。"
     "画面中央的星辰猫娘少女（蓝紫渐变粉紫超长卷发、头顶呆毛、双丸子头、蓝紫毛绒猫耳、左侧大号幻彩四芒星发饰、"
-    "左粉右金异色瞳、深靛蓝星辰露脐短上衣与宽大白边外披袖、深蓝白蕾丝短裙、右腿星辰腿环、白堆堆袜与虹彩厚底鞋、蓬松渐变猫尾）"
+    "左粉右金异色瞳、深靛蓝金边星辰露脐短上衣与胸口白底四芒星、轻盈飘逸的深蓝紫金边长款星辰广袖、深蓝白蕾丝星辰短裙、右腿星辰腿环、白堆堆袜与虹彩厚底鞋、蓬松渐变猫尾）"
     "被无形力量轻轻拎住后领口悬空提离地面，面对捉弄展现出傲娇又不失优雅的小猫反重力悬空姿态："
     "她的眼型全程保持原画中精致灵动的左粉右金异色瞳（绝对不要睁大圆眼，不要呆萌惊慌），"
     "刚悬空时毛绒猫耳轻轻向后压成委屈又克制的飞机耳，长睫轻颤后半眯着异色瞳向斜上方淡淡斜睨过来一眼，"
@@ -824,7 +838,7 @@ def main() -> int:
                     print(f"  Locked canonical_transform: scale={tx['scale']}, ox={tx['overlay_x']}, oy={tx['overlay_y']}", flush=True)
                 normalize_step03(s2, s3, tx, is_drag_pendulum=job["is_drag"])
                 tone_locked_step04(s3, s4, name)
-                make_preview_sheet(s4, pv, num_frames=(12 if job["is_drag"] else 8))
+                make_preview_sheet(s4, pv, num_frames=(12 if (job["is_drag"] or name == "spinosaurus") else 8))
                 print(f"  Post-processed -> {s4.name} ({s4.stat().st_size / 1e3:.1f} KB)", flush=True)
             else:
                 print(f"  Already finished {s4.name}", flush=True)
