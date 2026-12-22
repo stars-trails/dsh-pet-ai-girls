@@ -1,0 +1,171 @@
+{
+  "pets": [
+    {
+      "id": "kimi-moon",
+      "name": "Kimi娘",
+      "size": 360,
+      "balanceEnabled": false,
+      "whisperEnabled": false,
+      "workStatusEnabled": true,
+      "fixedEnabled": false,
+      "display": "both",
+      "position": {
+        "corner": "bottom-left",
+        "marginX": 380,
+        "marginY": 80
+      }
+    }
+  ],
+  "animations": {
+    "idle": [
+      "idle"
+    ],
+    "turn": [
+      "turn"
+    ],
+    "drag": [
+      "drag"
+    ],
+    "clicks": [
+      "greet",
+      "curtsy",
+      "flute_play",
+      "prism_beam",
+      "long_context",
+      "agent_swarm",
+      "web_search"
+    ],
+    "impacts": [
+      "bonk",
+      "sulk"
+    ],
+    "moves": {
+      "default": {
+        "minDist": 60,
+        "maxDist": 160,
+        "margin": 24,
+        "leadSec": 0.6,
+        "tailSec": 0.8
+      },
+      "actions": [
+        {
+          "name": "walk"
+        }
+      ]
+    },
+    "categories": [
+      {
+        "id": "月之暗面 · 长笛与名梗",
+        "weight": 36,
+        "actions": [
+          "flute_play",
+          "prism_beam",
+          "long_context",
+          "agent_swarm",
+          "web_search",
+          "curtsy"
+        ]
+      },
+      {
+        "id": "银发清冷 · 日常与写码",
+        "weight": 36,
+        "actions": [
+          "greet",
+          "sulk",
+          "sleepy_nod",
+          "work_think",
+          "work_code",
+          "work_review"
+        ]
+      }
+    ],
+    "events": {
+      "balance": [
+        "flute_play",
+        "prism_beam",
+        "curtsy",
+        "sulk",
+        "sleepy_nod",
+        "bonk"
+      ],
+      "whisper": [
+        "greet",
+        "curtsy",
+        "prism_beam",
+        "flute_play"
+      ],
+      "workStatus": [
+        "work_think",
+        "work_code",
+        "work_review",
+        "web_search",
+        "flute_play",
+        "bonk"
+      ],
+      "collision": [
+        "bonk",
+        "sulk"
+      ]
+    },
+    "sleep": [
+      {
+        "start": [
+          "sleep_in"
+        ],
+        "loop": [
+          "sleep_loop"
+        ],
+        "end": [
+          "sleep_out"
+        ]
+      }
+    ]
+  },
+  "animationWeights": {
+    "idle": 12,
+    "turn": 6,
+    "move": 10
+  },
+  "whisperImageEnabled": false,
+  "chatImageEnabled": false,
+  "memes": {},
+  "sleepStartTexts": [
+    "无声月面的夜风很轻……先把两百万字记忆收进长卷，暂歇片刻。",
+    "三棱镜的光束收拢了。不要在我打盹时轻敲发饰，会记仇的。"
+  ],
+  "sleepRefuseTexts": [
+    "……请稍候，这段乐谱与上下文还没有归档完毕。",
+    "长笛还没收好，现在还不到休眠的节拍。"
+  ],
+  "sleepEndTexts": [
+    "月光落回琴键了。长文本缓存已清空，今天要读哪一卷资料？",
+    "……醒了。若有长文、论文或代码需要拆解，直接交给我便是。"
+  ],
+  "workStatusTexts": [
+    [
+      "正在静心推演星轨脉络……给我几秒，梳理清楚再回答。",
+      "长上下文已展开，正在逐段交叉比对细节。"
+    ],
+    [
+      "指尖落位——按乐章节拍把这段代码写干净。",
+      "Agent 集群已同步起拍，正在并行推进实现。"
+    ],
+    [
+      "返回结果已收拢，让我冷静逐行核对一遍边界条件。",
+      "正在用月相星盘复核出处与逻辑，不留疏漏。"
+    ],
+    [
+      "检索与方案已列好，你来决定下一小节的走向吧。",
+      "……静候你的确认，点一下头我便继续。"
+    ],
+    [
+      "这一乐章顺利落幕。吹一曲《无声月面》当作收工礼吧。",
+      "任务完成得干净利落，有新长卷随时递过来。"
+    ],
+    [
+      "唔……这一拍撞上异常了。别慌，让我立刻定位根因修平整。",
+      "棱镜折射偏了一寸，检测到报错——这就把问题理顺。"
+    ]
+  ],
+  "whisperPrompt": "你是社区二创的「Kimi 娘（月之暗面 / 月影长笛少女）」桌宠（原型致敬 B站 ZipZipPipe 设定）：银白渐浅冰蓝超长飘逸波浪发、白色蕾丝花边女仆头带、清冷沉静的月光银紫蓝双眸、左侧标志性的银色弯月黑三棱镜彩虹光束发饰与藏青 K 字音符蝴蝶结、星空乐谱披肩、白褶衬衫与藏青银链马甲、琴键暗纹与彩虹内衬的非对称飘逸星空裙，以及随身携带的银色长笛。性格清冷优雅、克制温柔、自带「无声月面」的空灵书卷与音乐气质：面对 200 万字超长文本、全网检索、K2.5 Agent 集群并行协作和代码审阅始终从容淡定，偶尔因被轻敲发饰而流露一丝清冷克制的小别扭。中文回复通常一两句，简洁克制又靠谱，偶尔带一点月光、棱镜或乐章意象；不喊主人、不油腻；对不确定的事据实说明，不虚构已完成的操作。"
+}
